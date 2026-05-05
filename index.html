@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sümeyye Akçay | Portfolyo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-color: #c9d1d9;
+            --accent-color: #4285F4;
+            --gradient: linear-gradient(45deg, #02030c, #030c13, #131b2b);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Hero Section - Capsule Render Stilinde */
+        header {
+            background-image: url('https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=300&section=header&text=Sümeyye%20Akçay&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer%20|%20Tech%20Enthusiast&descSize=20&descColor=ffffff&descAlignY=55&animation=fadeIn');
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            padding: 0 20px;
+        }
+
+        .typing-svg {
+            margin-top: 100px;
+            margin-bottom: 20px;
+        }
+
+        /* Sosyal Medya Butonları */
+        .social-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: transform 0.3s;
+        }
+
+        .social-links a:hover { transform: translateY(-3px); }
+        .linkedin { background: #0077B5; }
+        .github { background: #181717; }
+        .email { background: #D14836; }
+
+        /* Bölümler */
+        section {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 1px solid #30363d;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+
+        /* Tech Stack */
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .tech-stack img { height: 35px; }
+
+        /* Stats */
+        .github-stats {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .github-stats img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        footer {
+            background-image: url('https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=120&section=footer');
+            height: 120px;
+            background-size: cover;
+            margin-top: 50px;
+            text-align: center;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header></header>
+
+    <div class="container">
+        
+        <div class="typing-svg" align="center">
+            <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4285F4&center=true&vCenter=true&repeat=true&width=600&height=30&lines=Merhaba,+Ben+S%C3%BCmeyye!+%F0%9F%91%8B;Software+Developer;Gelece%C4%9Fi+Kodluyorum" alt="Typing SVG" />
+        </div>
+
+        <div class="social-links">
+            <a href="#" class="linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="#" class="github"><i class="fab fa-github"></i> GitHub</a>
+            <a href="mailto:senin.email@adresin.com" class="email"><i class="fas fa-envelope"></i> E-Posta</a>
+        </div>
+
+        <section id="about">
+            <h2><i class="fas fa-user-gear"></i> Hakkımda</h2>
+            <p>Merhaba! Ben <strong>Sümeyye Akçay</strong>. Yazılım geliştirme dünyasına tutkuyla bağlıyım. Yeni teknolojiler öğrenmeyi, kendimi geliştirmeyi ve yaratıcı çözümler üretmeyi seviyorum.</p>
+            <ul>
+                <li>🔭 Şu anda <strong>Yapay Zeka destekli projeler</strong> üzerinde çalışıyorum.</li>
+                <li>🌱 Sürekli olarak <strong>React, Python ve Bulut Bilişim</strong> konularında kendimi eğitiyorum.</li>
+                <li>💬 Teknoloji, inovasyon ve açık kaynak projeler hakkında sohbet etmeyi severim.</li>
+            </ul>
+        </section>
+
+        <div class="grid">
+            <section>
+                <h2><i class="fas fa-lightbulb"></i> Projeler</h2>
+                <ul>
+                    <li><strong>Proje 1:</strong> Web tabanlı otomasyon sistemi.</li>
+                    <li><strong>Proje 2:</strong> Veri analizi ve görselleştirme aracı.</li>
+                    <li><strong>Proje 3:</strong> Kişisel asistan uygulaması.</li>
+                </ul>
+            </section>
+            <section>
+                <h2><i class="fas fa-graduation-cap"></i> Eğitim</h2>
+                <ul>
+                    <li><strong>Üniversite:</strong> Bilgisayar Mühendisliği / Yazılım</li>
+                    <li><strong>Sertifika:</strong> BTK Akademi - Veri Bilimi</li>
+                    <li><strong>Sertifika:</strong> Udemy - Full Stack Development</li>
+                </ul>
+            </section>
+        </div>
+
+        <section id="skills">
+            <h2><i class="fas fa-wrench"></i> Tech Stack</h2>
+            <div class="tech-stack">
+                <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+                <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+                <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+                <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+                <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+                <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+            </div>
+        </section>
+
+        <section id="stats">
+            <h2><i class="fas fa-chart-line"></i> GitHub İstatistikleri</h2>
+            <div class="github-stats">
+                <!-- KULLANICI ADINI DEĞİŞTİRMEYİ UNUTMA -->
+                <img src="https://github-readme-stats.vercel.app/api?username=DrMuratAltun&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=161b22" />
+                <img src="https://github-readme-activity-graph.vercel.app/graph?username=DrMuratAltun&theme=tokyo-night&hide_border=true&bg_color=161b22&color=70a5fd&line=bf91f3&point=38bdae" width="100%" />
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Sümeyye Akçay - Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
